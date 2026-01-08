@@ -7,25 +7,53 @@ import {
   SiXampp,
   SiStrapi,
 } from "react-icons/si";
+import { OverlayTrigger, Tooltip } from "react-bootstrap";
+
+const TechTooltip = ({ text, children }) => (
+  <OverlayTrigger
+    placement="top"
+    overlay={<Tooltip>{text}</Tooltip>}
+  >
+    <div >
+      {children}
+    </div>
+  </OverlayTrigger>
+);
 
 function Toolstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiWindows />
+
+      <Col className="tech-icons" xs={4} md={2}>
+        <TechTooltip text="Windows">
+          <SiWindows />
+        </TechTooltip>
       </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiVisualstudiocode />
+
+      <Col className="tech-icons" xs={4} md={2}>
+        <TechTooltip text="VS Code">
+          <SiVisualstudiocode />
+        </TechTooltip>
       </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiPostman />
+
+      <Col className="tech-icons" xs={4} md={2}>
+        <TechTooltip text="Postman">
+          <SiPostman />
+        </TechTooltip>
       </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiStrapi />
+
+      <Col className="tech-icons" xs={4} md={2}>
+        <TechTooltip text="Strapi">
+          <SiStrapi />
+        </TechTooltip>
       </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiXampp />
+
+      <Col className="tech-icons" xs={4} md={2}>
+        <TechTooltip text="XAMPP">
+          <SiXampp />
+        </TechTooltip>
       </Col>
+
     </Row>
   );
 }

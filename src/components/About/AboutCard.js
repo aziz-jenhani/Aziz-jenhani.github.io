@@ -8,29 +8,35 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone, I am <span className="purple">Ahmed Aziz Jenhani </span>
-            from <span className="purple"> Nabeul, Tunisia.</span>
-            <br />Student Engineer in Computer Science | Software Engineering | Web Developer
+            Hi! I’m <span className="purple">Ahmed Aziz Jenhani</span>, a{" "}
+            <span className="purple">junior full-stack software engineer</span>{" "}
+            based in <span className="purple">Nabeul, Tunisia</span>.
+            <br />
+            Specialized in <span className="purple">
+              Computer Science
+            </span>, <span className="purple">Software Engineering</span>, and{" "}
+            <span className="purple">Web & Mobile Development</span>.
             <br />
             <br />
-            Apart from coding, some other activities that I love to do!
+            Beyond coding, I enjoy staying curious and active through:
           </p>
+
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games
+              <ImPointRight /> Playing games
             </li>
             <li className="about-activity">
-              <ImPointRight />Sports
+              <ImPointRight /> Sports & fitness
             </li>
             <li className="about-activity">
-              <ImPointRight /> Travelling
+              <ImPointRight /> Traveling and exploring new cultures
             </li>
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            “Strive to build things that make a difference.”
           </p>
-          <footer className="blockquote-footer">A.A.JENHANI</footer>
+          <footer className="blockquote-footer">A.A. Jenhani</footer>
         </blockquote>
       </Card.Body>
     </Card>

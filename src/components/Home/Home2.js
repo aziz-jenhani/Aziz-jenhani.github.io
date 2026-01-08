@@ -19,37 +19,44 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I fell in love with programming and I have at least learnt
-              something, I think… 🤷‍♂️
-              <br />
-              <br />I am fluent in classics like
-              <i>
-                <b className="purple"> Express, Javascript and SQL. </b>
-              </i>
+              I am a passionate{" "}
+              <b className="purple">junior full-stack software developer</b>{" "}
+              specialized in building modern web and mobile applications.
               <br />
               <br />
-              My field of Interest's are building new &nbsp;
-              <i>
-                <b className="purple">Web Technologies and Products </b> and
-                also in areas related to{" "}
-                <b className="purple">
-                   Natural Launguage Processing.
-                </b>
-              </i>
+              With a solid academic background in{" "}
+              <b className="purple">software engineering</b> and hands-on
+              experience across multiple projects and internships, I enjoy
+              transforming ideas into{" "}
+              <b className="purple">
+                scalable, high-performance digital solutions
+              </b>
+              .
               <br />
               <br />
-              Whenever possible, I also apply my passion for developing products
-              with <b className="purple">Node.js</b> and
-              <i>
-                <b className="purple">
-                  {" "}
-                  Modern Javascript Library and Frameworks
-                </b>
-              </i>
-              &nbsp; like
-              <i>
-                <b className="purple"> React.js </b>
-              </i>
+              My technical expertise spans{" "}
+              <b className="purple">
+                React, Next.js, React Native, NestJS, and TypeScript
+              </b>
+              , covering modern frontend and backend architectures. I have
+              worked in <b className="purple">Agile environments</b>,
+              contributing to responsive user interfaces, robust APIs, and
+              end-to-end solutions.
+              <br />
+              <br />I am particularly interested in building{" "}
+              <b className="purple">
+                innovative web technologies and digital products
+              </b>
+              , as well as exploring areas related to{" "}
+              <b className="purple">
+                Artificial Intelligence and Natural Language Processing
+              </b>
+              .
+              <br />
+              <br />
+              Driven by curiosity and continuous learning, I strive to write{" "}
+              <b className="purple">clean, maintainable code</b> and deliver
+              real value through collaboration and strong technical execution.
             </p>
           </Col>
           <Col md={4} className="myAvtar">
