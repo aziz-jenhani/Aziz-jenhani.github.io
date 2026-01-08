@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/static/css/main.70946e3c.css",
+    "main.js": "/static/js/main.75eabd36.js",
+    "static/js/415.4d6acbeb.chunk.js": "/static/js/415.4d6acbeb.chunk.js",
+    "static/js/787.1ed0c42c.chunk.js": "/static/js/787.1ed0c42c.chunk.js",
+    "static/media/2.png": "/static/media/2.a01d8907669e8f6a2455.png",
+    "static/media/ecomm.png": "/static/media/ecomm.5ac905efc97fb2e05392.png",
+    "static/media/image.png": "/static/media/image.79cd6f163f994321f479.png",
+    "static/media/FRCVV.pdf": "/static/media/FRCVV.ff3aa5349d80a428afa2.pdf",
+    "static/media/prompt.png": "/static/media/prompt.69f2fbe3b66af325813b.png",
+    "static/media/home-main.svg": "/static/media/home-main.541f8179af8209ce03ccf2178fe62dbf.svg",
+    "static/media/about.png": "/static/media/about.aee0f771fbfc1e7b8fa8.png",
+    "static/media/ENCVV.pdf": "/static/media/ENCVV.9799f5b071102bbbc8a5.pdf",
+    "static/media/logify.png": "/static/media/logify.474e3cc5f4d7be73681d.png",
+    "static/media/restaurent.png": "/static/media/restaurent.c7f79b3ab6b1158457b6.png",
+    "static/media/Task.png": "/static/media/Task.d3a7f6e8a300f9bc9592.png",
+    "static/media/home-bg.jpg": "/static/media/home-bg.dc52d5d40a40b13154b0.jpg",
+    "static/media/logo.png": "/static/media/logo.6104472217b1ce90f83a.png",
+    "static/media/pre.svg": "/static/media/pre.d4812f51c8c80976eaab.svg",
+    "index.html": "/index.html",
+    "main.70946e3c.css.map": "/static/css/main.70946e3c.css.map",
+    "main.75eabd36.js.map": "/static/js/main.75eabd36.js.map",
+    "415.4d6acbeb.chunk.js.map": "/static/js/415.4d6acbeb.chunk.js.map",
+    "787.1ed0c42c.chunk.js.map": "/static/js/787.1ed0c42c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.70946e3c.css",
+    "static/js/main.75eabd36.js"
+  ]
+}
